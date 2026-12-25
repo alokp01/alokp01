@@ -1,12 +1,12 @@
 👋 Hi, I'm Alok Pandey
 
-🔄 Transitioning my career towards API Testing & Test Automation
+🔄 Transitioning my career towards SDET 
 
 🧪 Currently focused on building practical API automation projects using Python, Pytest, Postman, and Playwright, while strengthening my understanding of software testing, REST APIs, and automation frameworks.
 
 💼 Background
 
-1 year and 9 months of professional experience at TCS in Access Management, bringing experience in corporate processes, documentation, communication, and cross-functional collaboration.
+1 year and 9 months of professional experience at TCS in API Testing, bringing experience in corporate processes, documentation, communication, and cross-functional collaboration.
 
 Actively developing practical skills in API testing and automation through hands-on projects.
 
